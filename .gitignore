@@ -1,0 +1,26 @@
+# --- API Key ve Gizli Ayar Dosyaları ---
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.json.user
+*.secrets.json
+
+# --- .NET Derleme Çıktıları ---
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+.vscode/
+
+# --- Node / React Bağımlılıkları ---
+node_modules/
+dist/
+build/
+.npm/
+
+# --- Loglar ve Geçici Dosyalar ---
+*.log
+.DS_Store
+Thumbs.db

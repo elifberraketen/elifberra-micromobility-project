@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+}
+
+.mapboxgl-popup-content {
+  border-radius: 0.75rem !important;
+  padding: 0 !important;
+}

@@ -1,0 +1,9 @@
+station_id,name,latitude,longitude,capacity,address,electric_compatible
+KNY001,Mevlana Meydanı Istasyonu,37.8713,32.5031,20,Mevlana Cad. No:1,true
+KNY002,Alaaddin Tepesi Istasyonu,37.8719,32.4923,16,Alaaddin Bulvarı,true
+KNY003,Konya Universitesi Istasyonu,37.8639,32.4933,24,Universite Cad.,false
+KNY004,Kule Site Istasyonu,37.8802,32.5210,12,Kule Sitesi Girisi,true
+KNY005,Otogar Istasyonu,37.8480,32.4550,18,Konya Otogar,false
+KNY006,Selcuklu Kongre Merkezi,37.8865,32.4842,14,Selcuklu Merkez,true
+KNY007,Meram Kultur Merkezi,37.8570,32.4771,10,Meram Cad.,false
+KNY008,Zafer Meydani,37.8697,32.4952,16,Zafer Meydani,true
